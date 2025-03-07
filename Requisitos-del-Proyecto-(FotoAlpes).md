@@ -10,7 +10,7 @@ Requisitos Funcionales (RF):
 9. Módulo de administración 
 10. Optimización de tiempos de producción 
 
-Requisitos No Funcionales (RNF):
+Atributos de Calidad:
 1. Seguridad y privacidad 
 2. Escalabilidad 
 3. Disponibilidad 
