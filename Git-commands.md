@@ -1,42 +1,124 @@
-Git init: Inicializar mi repositorio, se crea mi repositorio desde el cmd
+# Comandos Git Básicos
 
-git status: Ver el status de mi repositorio
+## Configuración Básica
 
-git remote add origin (Pegamos el link del repositorio): Aquí se conecta nuestro repositorio local con nuestro repositorio en Github
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git config --global user.name "TuNombre"` | Configurar nombre en los commits. |
+| `git config --global user.email tuemail@gmail.com` | Configurar email para los commits. |
+| `git config --global color.ui true` | Habilitar colores en la interfaz de Git. |
 
-git remote: Para ver si esta en mi repositorio 
+## Iniciando un Repositorio
 
-git add .: Añadir los cambios
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git init` | Inicializar un repositorio en una carpeta. |
+| `git clone <url>` | Clonar un repositorio. |
+| `git clone <url> git-demo` | Clonar un repositorio en una carpeta específica. |
 
-git commit -m "Hello": Comentarios para etiquetar cambios, y me guarda los cambios
+## GIT ADD (Agregar Archivos)
 
-git push: Empujarlo a la nube
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git add .` | Añadir todos los archivos para commit. |
+| `git add <archivo>` | Añadir un archivo en particular. |
+| `git add --all` | Añadir todos los archivos omitiendo los nuevos. |
+| `git add *.txt` | Añadir archivos por extensión. |
+| `git add docs/` | Añadir archivos dentro de un directorio. |
 
-git push -f origin main: Para empujarlo a la nube
+## GIT COMMIT (Guardar Cambios)
 
-git commit -am "comentario": Esto me resume git add. y git commit
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git commit -m "Mensaje del commit"` | Crear un commit con mensaje. |
+| `git commit -a -m "Mensaje del commit"` | Agregar y hacer commit directamente. |
+| `git commit --amend -m "Nuevo mensaje"` | Modificar el último commit sin crear uno nuevo. |
 
-git reset .: Eliminar lo que hemos añadido con git add .
+## GIT PUSH (Subir Cambios)
 
-git checkout -- .: Luego que hago el commit queda guardado todo, pero si quiero devolverme, este comando me reestructura el código como estaba antes del último commit
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git push origin <branch>` | Subir cambios al repositorio remoto. |
+| `git push --tags` | Subir un tag al repositorio remoto. |
+| `git push -f origin main` | Forzar la subida de cambios a la rama principal. |
 
-git log: Me permite ver todos los commit que he hecho
+## GIT LOG (Ver Historial de Cambios)
 
-git merge (nombre de la rama): Si quiero pasar unir mi rama a la rama principal, me paro en la rama master, pongo este comando con la rama necesaria y este comando me une las ramas...me salgo del json con :wq!
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git log` | Mostrar historial de commits. |
+| `git log --oneline --stat` | Mostrar historial resumido. |
+| `git log --oneline --graph` | Mostrar historial en forma de gráfico. |
 
-git checkout -b: Crear nueva rama y moverme a ella
+## GIT DIFF (Comparación de Cambios)
 
-git branch: Si solo quiero crear una rama
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git diff` | Ver diferencias en archivos modificados. |
+| `git diff --staged` | Ver diferencias en archivos ya añadidos. |
 
-git branch: Para ver donde estoy parado
+## GIT RESET (Revertir Cambios)
 
-git branch -d (Nombre de la rama): Para borrar una rama 
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git reset HEAD <archivo>` | Sacar un archivo del commit. |
+| `git reset --soft HEAD^` | Revertir el último commit manteniendo cambios en staging. |
+| `git reset --hard HEAD^` | Revertir el último commit eliminando cambios. |
+| `git reset --hard HEAD^^` | Revertir los dos últimos commits eliminando cambios. |
 
-git checkout (Nombre de la rama): Es para pararme en una rama 
+## GIT REMOTE (Repositorios Remotos)
 
-git branch quality: Es para crear una nueva rama pero no me para en la rama
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git remote add origin <url>` | Añadir un repositorio remoto. |
+| `git remote set-url origin <url>` | Cambiar la URL del repositorio remoto. |
+| `git remote rm <nombre/origin>` | Eliminar un repositorio remoto. |
+| `git remote -v` | Mostrar los repositorios remotos. |
+| `git remote show origin` | Mostrar los branches remotos. |
+| `git remote prune origin` | Limpiar branches eliminados. |
 
-git branch -M: Es para cambiarle el nombre a una rama
+## GIT BRANCH (Manejo de Ramas)
 
-git pull origin main  y git fech actualizar mi rama despues de hacer git checkout
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git branch <nombreRama>` | Crear una nueva rama. |
+| `git branch` | Listar las ramas. |
+| `git branch -d <nombreRama>` | Eliminar una rama local. |
+| `git branch -M <nuevoNombre>` | Renombrar una rama. |
+
+## GIT MERGE (Unir Ramas)
+
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git merge <nombreRama>` | Unir una rama con otra. |
+| `:wq!` | Salir del editor de merge en caso de conflictos. |
+
+## GIT CHECKOUT (Cambiar de Rama)
+
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git checkout <nombreRama>` | Cambiar a una rama específica. |
+| `git checkout -b <nuevaRama>` | Crear una nueva rama y moverse a ella. |
+| `git checkout -- <archivo>` | Descartar cambios en un archivo. |
+
+## GIT REBASE (Actualizar Ramas)
+
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git rebase <nombreRama>` | Actualizar la rama actual con otra. |
+| `git rebase --continue` | Continuar el rebase después de resolver conflictos. |
+| `git rebase --skip` | Omitir un commit en el rebase. |
+| `git rebase --abort` | Cancelar el rebase y volver al estado inicial. |
+
+## Otros Comandos Útiles
+
+| **Comando** | **Descripción** |
+|------------|----------------|
+| `git status` | Ver estado del repositorio. |
+| `git pull origin <nombreRama>` | Actualizar el repositorio con cambios remotos. |
+| `git fetch` | Descargar cambios sin fusionarlos automáticamente. |
+| `git reset .` | Eliminar lo que se ha añadido con `git add .`. |
+
+
+
 
