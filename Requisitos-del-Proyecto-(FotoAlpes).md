@@ -22,4 +22,4 @@
 | **Disponibilidad** | Debe estar activa y funcionando casi todo el tiempo (99.9% del tiempo). |
 | **Fácil de usar** | Diseño claro e intuitivo para que cualquiera pueda navegar sin dificultad. |
 | **Compatible con móviles y navegadores** | Debe funcionar en celulares y computadoras. |
-| **Rápida y eficiente** | Las
+| **Rendimiento** | Debe funcionar Rápida y eficiente
