@@ -1,12 +1,14 @@
 **HISTORIAS DE USUARIO QUE REPRESENTEN LAS INTERACCIONES CLAVE**
 
-| **ID**    | **Título** | **Descripción** | **Criterios de Aceptación** |
-|-----------|-----------|----------------|-----------------------------|
-| **HU-001** | Registro de Estudiantes | Como usuario, quiero registrar un estudiante con su nombre y edad para agregarlo al sistema. | ✅ El sistema debe permitir ingresar un nombre y una edad. <br> ✅ Si los campos están vacíos o la edad es inválida, debe mostrar un mensaje de error. <br> ✅ El estudiante se agrega correctamente a la lista si los datos son válidos. |
-| **HU-002** | Listar Estudiantes | Como usuario, quiero visualizar una lista de todos los estudiantes registrados para revisar la información. | ✅ La lista debe mostrar el nombre y la edad de cada estudiante. <br> ✅ La información debe actualizarse en tiempo real al agregar un nuevo estudiante. |
-| **HU-003** | Buscar Estudiantes | Como usuario, quiero buscar estudiantes por nombre o edad para encontrarlos rápidamente. | ✅ El sistema debe permitir ingresar un nombre o edad como criterio de búsqueda. <br> ✅ Si no hay coincidencias, debe mostrar un mensaje indicando que no se encontraron resultados. |
-| **HU-004** | Ordenar Estudiantes por Nombre | Como usuario, quiero ordenar la lista de estudiantes por nombre en orden ascendente y descendente. | ✅ Debe haber un botón para ordenar de A-Z y otro para ordenar de Z-A. <br> ✅ La lista debe actualizarse automáticamente al cambiar el orden. |
-| **HU-005** | Ordenar Estudiantes por Edad | Como usuario, quiero ordenar la lista de estudiantes por edad en orden ascendente y descendente. | ✅ Debe haber un botón para ordenar de menor a mayor y otro para ordenar de mayor a menor. <br> ✅ La lista debe actualizarse automáticamente al cambiar el orden. |
-| **HU-006** | Editar Estudiantes | Como usuario, quiero poder modificar el nombre o la edad de un estudiante para corregir errores o actualizar datos. | ✅ Al hacer clic en un estudiante, debe aparecer una opción para editar su información. <br> ✅ Si los datos son inválidos, debe mostrar un mensaje de error. <br> ✅ Los cambios deben guardarse correctamente y reflejarse en la lista. |
-| **HU-007** | Eliminar Estudiantes | Como usuario, quiero eliminar un estudiante de la lista para mantener la información actualizada. | ✅ Debe haber un botón para eliminar junto a cada estudiante. <br> ✅ El sistema debe pedir confirmación antes de eliminar un estudiante. <br> ✅ El estudiante debe eliminarse correctamente de la lista y de la base de datos. |
+| **ID**    | **Título** | **Descripción** |
+|-----------|-----------|----------------|
+| **HU-001** | Registro de Estudiantes | Como usuario, quiero registrar un estudiante con su nombre y edad para agregarlo al sistema. |
+| **HU-002** | Listar Estudiantes | Como usuario, quiero visualizar una lista de todos los estudiantes registrados para revisar la información. |
+| **HU-003** | Buscar Estudiantes | Como usuario, quiero buscar estudiantes por nombre o edad para encontrarlos rápidamente. |
+| **HU-004** | Ordenar Estudiantes por Nombre | Como usuario, quiero ordenar la lista de estudiantes por nombre en orden ascendente y descendente. |
+| **HU-005** | Ordenar Estudiantes por Edad | Como usuario, quiero ordenar la lista de estudiantes por edad en orden ascendente y descendente. |
+| **HU-006** | Editar Estudiantes | Como usuario, quiero poder modificar el nombre o la edad de un estudiante para corregir errores o actualizar datos. |
+| **HU-007** | Eliminar Estudiantes | Como usuario, quiero eliminar un estudiante de la lista para mantener la información actualizada. |
+
+
 
